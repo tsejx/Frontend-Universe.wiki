@@ -37,17 +37,12 @@
 
 ##### UI框架
 
-- ant-design
+- [ant-design](https://github.com/ant-design/ant-design) 蚂蚁金服出品的UI设计语言
 
-- Semantic-UI-React UI框架 Semantic-UI 的 React 实践
+- [Semantic-UI-React](https://github.com/Semantic-Org/Semantic-UI-React) Semantic-UI 的 React 实践
 
-#3### 业务组件
+#### 业务组件
 
-|   类型   |   业务组件   |
-| ---- | ---- |
-|  轮播图    |   react-slick   |
-|  路由    |      |
-|  布局    |      |
 
 ---
 
