@@ -1,6 +1,5 @@
-# CSS
 
-## 动画
+### 动画库
 
 - [hover.css](https://github.com/IanLunn/Hover)
 - [animate.css](https://github.com/daneden/animate.css)
